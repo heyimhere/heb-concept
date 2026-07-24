@@ -1,4 +1,4 @@
-# H-E-B Concept — a résumé served like a grocery run
+# H-E-B Concept: a résumé served like a grocery run
 
 A single-page portfolio built to look and feel like [heb.com](https://www.heb.com),
 but repurposed as a job application. It reskins the familiar H-E-B storefront so
@@ -16,35 +16,35 @@ Every section is a straight-faced parody of a grocery storefront:
 | Storefront element | Repurposed as |
 | --- | --- |
 | `J·M·A` logo pill (the H-E-B oval) | The candidate's mark |
-| Search bar | Functional — search a section name or keyword and it scrolls + highlights it |
+| Search bar | Functional: search a section name or keyword and it scrolls + highlights it |
 | Cart with live count | Skills you "add to cart," pre-loaded with React |
 | Red delivery hero | The pitch: *"A senior engineer who already thinks like H-E-B"* |
 | Promo value tiles | H-E-B's Service / Heart / Innovation values, tied to real experience |
-| "Warm weather essentials" carousel | **What I bring to the table** — skills as product cards |
+| "Warm weather essentials" carousel | **What I bring to the table**, with skills as product cards |
 | "Our Finest" carousel | **Featured projects** |
 | Spirit-of-H-E-B feature | *"We're in the people business…"* → the why-H-E-B narrative |
 | Order history | Work experience as itemized receipt cards |
 
 ### Interactive bits
 
-- **Search** — type into the header search (e.g. `react`, `marriott`, `ruunt`,
+- **Search:** type into the header search (e.g. `react`, `marriott`, `ruunt`,
   `values`, `hire`) and press Enter; the matching section scrolls into view and
   pulses a coupon-yellow highlight ring.
-- **Cart** — the header cart starts with the React skill in it. "Add to cart" on
+- **Cart:** the header cart starts with the React skill in it. "Add to cart" on
   any skill card toggles it in or out; the badge count animates, and a dropdown
   lists everything in the cart with per-item remove (✕) and a Clear button.
-- **Motion** — an orchestrated hero load sequence, subtle scroll-reveals on each
+- **Motion:** an orchestrated hero load sequence, subtle scroll-reveals on each
   section, and a small lift on card hover. All motion respects the OS
   "reduce motion" setting (via Motion's `reducedMotion="user"`).
 
 ## Tech stack
 
-- **[Next.js 16](https://nextjs.org)** (App Router) + **React 19** — the page is
-  a fully static prerender; only the interactive islands ship JS.
-- **[Tailwind CSS v4](https://tailwindcss.com)** — CSS-first config (no
+- **[Next.js 16](https://nextjs.org)** (App Router) with **React 19**. The page
+  is a fully static prerender; only the interactive islands ship JS.
+- **[Tailwind CSS v4](https://tailwindcss.com):** CSS-first config (no
   `tailwind.config.js`); design tokens live in `app/globals.css` under
   `@theme inline`.
-- **[Motion](https://motion.dev) 12** (`motion/react`) — load, scroll, and
+- **[Motion](https://motion.dev) 12** (`motion/react`): load, scroll, and
   micro-interaction animations.
 - **TypeScript 5**, ESLint 9.
 - Fonts via `next/font`: **Archivo** (display) + **Geist** (body).
@@ -89,7 +89,7 @@ app/
     └── Footer.tsx          # contact + disclaimer
 ```
 
-**Editing content:** almost all copy lives in `app/_components/data.ts` — skills,
+**Editing content:** almost all copy lives in `app/_components/data.ts`: skills,
 projects, experience, value tiles, the "why H-E-B" reasons, and the search
 keyword index. Components stay presentational, so changing what the page says
 rarely means touching JSX.
