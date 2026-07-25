@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { CONTACT, NAV_LINKS, SEARCH_INDEX } from "./data";
 import CartMenu from "./CartMenu";
+import HomeButton from "./HomeButton";
 
 // Find the best-matching section for a search query.
 function findSection(raw: string) {
@@ -31,15 +32,11 @@ function revealSection(id: string) {
 function Logo() {
   // A rounded pill mirroring the H-E-B oval wordmark.
   return (
-    <a
-      href="#top"
-      aria-label={`${CONTACT.name}, home`}
-      className="flex shrink-0 items-center rounded-full bg-white px-3.5 py-1.5 shadow-sm ring-1 ring-black/5"
-    >
-      <span className="font-display text-lg font-extrabold tracking-[0.12em] text-heb-red sm:text-xl">
-        J·M·A
-      </span>
-    </a>
+    <HomeButton
+      className="px-3.5 py-1.5 ring-1 ring-black/5"
+      textClassName="text-lg sm:text-xl"
+      label={`${CONTACT.name}, home`}
+    />
   );
 }
 
