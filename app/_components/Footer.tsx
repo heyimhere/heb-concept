@@ -1,4 +1,5 @@
 import { CONTACT } from "./data";
+import HomeButton from "./HomeButton";
 
 export default function Footer() {
   return (
@@ -35,11 +36,7 @@ export default function Footer() {
         {/* Info columns */}
         <div className="grid gap-8 py-8 sm:grid-cols-3">
           <div>
-            <span className="inline-flex items-center rounded-full bg-white px-3 py-1 shadow-sm">
-              <span className="font-display text-lg font-extrabold tracking-[0.12em] text-heb-red">
-                J·M·A
-              </span>
-            </span>
+            <HomeButton className="px-3 py-1" textClassName="text-lg" />
             <p className="mt-3 max-w-xs text-sm text-white/85">
               {CONTACT.name}, {CONTACT.title}, based in {CONTACT.location}.
             </p>
